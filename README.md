@@ -12,3 +12,6 @@ Application Python pour gérer les étudiants et leurs notes.
 - Python
 - Git
 - GitHub
+## Mise à jour distante
+
+Modification effectuée directement depuis GitLab.
